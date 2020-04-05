@@ -1,2 +1,9 @@
-* [[English|Menu (EN)]]
-* [[Français|Menu (FR)]]
+# EN
+* [[DVB|DVB (EN)]]
+* [[Building|Building (EN)]]
+
+---
+
+# FR
+* [[TNT|TNT (FR)]]
+* [[Compilation|Compilation (FR)]]
