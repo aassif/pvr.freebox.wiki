@@ -1,9 +1,9 @@
 # EN
-* [[DVB|DVB (EN)]]
-* [[Building|Building (EN)]]
+* [[DVB|(EN) DVB]]
+* [[Building|(EN) Building]]
 
 ---
 
 # FR
-* [[TNT|TNT (FR)]]
-* [[Compilation|Compilation (FR)]]
+* [[TNT|(FR) TNT]]
+* [[Compilation|(FR) Compilation]]
