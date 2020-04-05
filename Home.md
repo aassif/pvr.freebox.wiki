@@ -1,1 +1,2 @@
-Welcome to the pvr.freebox wiki!
+* [[English|Menu (EN)]]
+* [[Français|Menu (FR)]]
