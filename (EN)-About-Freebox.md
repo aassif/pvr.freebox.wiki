@@ -11,9 +11,9 @@ In 2010, Free launch his 6th version called **Freebox Revolution**, still availa
 
 In 2015, Free launch the **Freebox Mini4K**. Basically it's a mini revolution server, the server part is cheaper, smaller but as powerful, but the player box has been replaced with the world first ISP's AndroidTV box !
 
-In 2019, Free finally released **Freebox Delta** and **Freebox One**, unfortunally these are overpriced luxury boxes, for the first time not rent, you have to pay for it and keep it, because it's basically a Devialet smart speaker and an high end NAS server. Freebox One returns to one only box, like 17 years ago, and is basically a cheap revolution box more expensive, but with Netflix and USB3 included.
+In 2019, Free finally released **Freebox Delta** and **Freebox One**, this time this is a expensive boxe, for the first time you have to pay the player box, because it's basically a Devialet smart speaker. The server is an high end NAS server, with 4G and netflix included. The Freebox One, returns to one only box, like 17 years ago, and is basically a cheap revolution box, more expensive, but with Netflix and USB3 included.
 
-**pvr.freebox** is an automated kodi pvr client for freebox multiposte, but only Revolution and Mini4k, as 2019 boxes hadn't activated multiposte yet, and V5 isn't available anymore. These boxes allow full access to IPTV, DVB-T, TV guide and recordings, without any config.
+**pvr.freebox** is an automated kodi pvr client for freebox multiposte, available on Revolution, Mini4k, Delta and One. V5 isn't available anymore. These boxes allow to kodi, full access to IPTV, DVB-T, TV guide and recordings, autodetected via the local freebox network.
 
 Freebox are also allowing TV via UPNP access if you cannot use pvr.freebox
 
