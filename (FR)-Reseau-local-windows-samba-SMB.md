@@ -1,1 +1,5 @@
-Si vous ne pouvez pas acceder au reseau local de la freebox rev/mini4k, c'est peut être à cause de son âge avancé, vous pouvez forcer dans Kodi la version 1 du SMB, et uniquement le 1, la seule version que connait la freebox: `Paramètres` > `Services` > `Smb`
+Si vous ne pouvez pas accéder au réseau local de la Freebox rev/mini4k, c'est peut être à cause de son âge avancé, vous pouvez forcer dans Kodi la **`version 1`** du **`SMB`**, et uniquement le 1, ainsi que la `Sécurité traditionnelle`. Pour se faire, il faut passer au moins en mode **`Expert`** dans les réglages puis :
+
+`Paramètres` > `Services` > `Client Smb`
+
+![Reglages SMB v1](https://ninjaw.files.wordpress.com/2020/04/screenshot001.png)
