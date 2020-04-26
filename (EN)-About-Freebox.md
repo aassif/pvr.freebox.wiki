@@ -1,4 +1,4 @@
-The Freebox is probably the most famous Iliad/Free, a french ISP, multimedia box.
+The Freebox is probably the most famous french ISP multimedia box. Made by Iliad/Free.
 
 Back in 2002, Free created the first triple play box in the world, an xDsl ISP box that include internet+phone+TV, at a very low price.
 Eventually Free will rule in France the price war but also the xdsl technology and speeds, developping his own server, making a long war with the government's Orange ISP, the only one able to install phone.
