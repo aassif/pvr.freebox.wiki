@@ -15,4 +15,5 @@ Plus rare et méconnu, avec la sortie de freebox os3.0 en 2014, il serait possib
 
 Pour diverses raisons, il arrive que la freebox ne présente plus la TNT sur son XML privé, alors qu'on les voit normalement dans le freebox player, mais donc qu'on ne les voit plus dans Kodi. C'est un bug qui n'a jamais été corrigé, il faut relancer la freebox server, puis relancer la recherche de chaines dans Kodi. Pour réinitialiser la freebox server correctement, on conseille de laisser une chaine de TNT affichée sur le player pendant qu'on reboot le server (cela n'a pas d'effet sur la TNT qui est programmée pour continuer d'afficher la TNT en cas de panne internet jusqu’à l’extinction). Il faut ensuite les relancer dans les paramètres de Kodi : \
 `Paramètres` > `Enregistreur / TV` > `Général` > `Gestionnaire de chaînes`.
+
 On peut aussi réinitialiser toutes les chaînes en cliquant `Effacer les données`.
