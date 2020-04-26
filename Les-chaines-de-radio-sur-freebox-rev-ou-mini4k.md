@@ -1,0 +1,1 @@
+Le service radio existe mais n'a jamais été publié sur l'XML privé de la fbx. Il faut donc trouver tout seul les URL, Certain freenautes les ont récupéré des flux de l'ancienne freebox HD. pvr.freebox ne les prend pas en charge, puisque la freebox ne permet pas d'y accéder autrement qu'en la forçant.
