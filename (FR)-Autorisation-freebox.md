@@ -1,0 +1,2 @@
+Le pvr.freebox nécessite de valider une autorisation sur l'écran de la freebox rev/mini4k pour fonctionner, en cas de bug d'affichage, essayez de relancer le plugin ou simplement de valider en appuyant sur le bouton tactile droite sur la freebox.
+![Autorisation freebox](https://ninjaw.files.wordpress.com/2019/02/20190120_142241.jpg)
