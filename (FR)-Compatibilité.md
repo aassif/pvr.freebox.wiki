@@ -1,2 +1,2 @@
-* Compatible Raspberry Pi, android, androidTV et linux sous Kodi 18 (Leia).
-* Integré toutes plateformes dès Kodi 19 (Matrix).
+* Compatible Raspberry Pi (2/3/4), Android (32/64) et Linux.
+* Intégré toutes plateformes dès Kodi 19 (Matrix).
