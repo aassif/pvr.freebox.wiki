@@ -17,3 +17,7 @@ Pour diverses raisons, il arrive que la freebox ne présente plus la TNT sur son
 `Paramètres` > `Enregistreur / TV` > `Général` > `Gestionnaire de chaînes`.
 
 On peut aussi réinitialiser toutes les chaînes en cliquant `Effacer les données`.
+
+# Pas de TNT sur POP
+
+Free a officiellement indiqué que la pop player était incapable techniquement de permettre l’émission de son cordon TNT vers le multiposte.
