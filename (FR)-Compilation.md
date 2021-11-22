@@ -8,6 +8,7 @@ Puis configurer le projet :
 * `PREFIX=$PWD`
 * `cd pvr.freebox`
 * `mkdir build`
+* `cd build`
 * `cmake \`\
   &emsp;`-DADDONS_TO_BUILD=pvr.freebox \`\
   &emsp;`-DADDON_SRC_PREFIX=$PREFIX \`\
